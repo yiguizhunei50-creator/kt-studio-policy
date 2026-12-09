@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>お絵かきロジック - やさしいピクロス｜kt-studio</title>
+  <meta name="description" content="やさしいお絵かきロジック（ピクロス／ノノグラム）の脳トレアプリ。kt-studio の公式ページ・サポート窓口です。">
+  <style>
+    :root {
+      --pink: #ffb6c9;
+      --pink-deep: #ff8fab;
+      --ink: #3a3340;
+      --card: #ffffff;
+      --bg: #fff1f5;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.9;
+      -webkit-text-size-adjust: 100%;
+    }
+    .wrap {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 32px 20px 56px;
+    }
+    header {
+      text-align: center;
+      background: linear-gradient(160deg, var(--pink) 0%, var(--pink-deep) 100%);
+      color: #fff;
+      border-radius: 24px;
+      padding: 40px 24px;
+      box-shadow: 0 8px 24px rgba(255, 143, 171, .35);
+    }
+    header .emoji { font-size: 56px; line-height: 1; }
+    header h1 {
+      margin: 16px 0 6px;
+      font-size: 26px;
+      letter-spacing: .02em;
+    }
+    header p { margin: 0; font-size: 16px; opacity: .95; }
+    .card {
+      background: var(--card);
+      border-radius: 20px;
+      padding: 24px 22px;
+      margin-top: 22px;
+      box-shadow: 0 4px 14px rgba(58, 51, 64, .06);
+    }
+    .card h2 {
+      font-size: 19px;
+      margin: 0 0 12px;
+      color: var(--pink-deep);
+    }
+    .card p { margin: 0 0 12px; }
+    a {
+      color: var(--pink-deep);
+      font-weight: 600;
+      word-break: break-all;
+    }
+    .btn {
+      display: block;
+      text-align: center;
+      background: var(--pink-deep);
+      color: #fff;
+      text-decoration: none;
+      padding: 16px;
+      border-radius: 14px;
+      font-size: 17px;
+      margin-top: 10px;
+    }
+    footer {
+      text-align: center;
+      color: #9a8f9c;
+      font-size: 13px;
+      margin-top: 32px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="emoji">🎨</div>
+      <h1>お絵かきロジック</h1>
+      <p>やさしいピクロス（お絵かきロジック）</p>
+    </header>
+
+    <section class="card">
+      <h2>このアプリについて</h2>
+      <p>
+        数字のヒントをたよりにマスをぬって、絵を完成させる「ピクロス（ノノグラム）」の
+        脳トレアプリです。時間せいげんはありません。ゆっくり楽しめます。
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>サポート・お問い合わせ</h2>
+      <p>
+        ご不明な点やご要望は、App Store のアプリページ内「デベロッパ」からご連絡ください。
+        いただいたお声はより良いアプリづくりの参考にさせていただきます。
+      </p>
+      <!-- 連絡先メールを載せる場合は下記のコメントを外して編集してください
+      <p>メール: <a href="mailto:example@example.com">example@example.com</a></p>
+      -->
+    </section>
+
+    <section class="card">
+      <h2>プライバシーポリシー</h2>
+      <p>個人情報のあつかいについては、こちらをご確認ください。</p>
+      <a class="btn" href="privacy_policy.html">
+        プライバシーポリシーを見る
+      </a>
+    </section>
+
+    <footer>
+      提供元: kt-studio
+    </footer>
+  </div>
+</body>
+</html>
