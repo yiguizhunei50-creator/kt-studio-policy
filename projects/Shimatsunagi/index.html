@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>しまつなぎ サポート｜kt-studio</title>
+  <meta name="description" content="「しまつなぎ - やさしい橋パズル」のサポートページです。遊びかた、よくある質問、お問い合わせ先、プライバシーポリシーをご案内します。">
+  <style>
+    :root {
+      /* アプリと同じ配色（lib/theme.dart の Paper） */
+      --sea: #3F6487;
+      --sea-deep: #2E4D6B;
+      --ink: #2A2419;
+      --ink-light: #7E7563;
+      --card: #FFFCF4;
+      --card-border: #E8DCC2;
+      --bg: #DEEBEC;
+      --grass: #5E8F4A;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.9;
+      -webkit-text-size-adjust: 100%;
+    }
+    .wrap {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 32px 20px 56px;
+    }
+    header {
+      text-align: center;
+      background: linear-gradient(160deg, var(--sea) 0%, var(--sea-deep) 100%);
+      color: #fff;
+      border-radius: 24px;
+      padding: 40px 24px;
+      box-shadow: 0 8px 24px rgba(46, 77, 107, .28);
+    }
+    header .mark { font-size: 44px; line-height: 1; letter-spacing: .06em; }
+    header h1 { margin: 14px 0 6px; font-size: 26px; letter-spacing: .02em; }
+    header p { margin: 0; font-size: 16px; opacity: .95; }
+    .lang { text-align: center; margin-top: 18px; font-size: 15px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 20px;
+      padding: 24px 22px;
+      margin-top: 22px;
+      box-shadow: 0 4px 14px rgba(42, 36, 25, .06);
+    }
+    .card h2 { font-size: 19px; margin: 0 0 12px; color: var(--sea-deep); }
+    .card p { margin: 0 0 12px; }
+    .card p:last-child { margin-bottom: 0; }
+    ol, ul { margin: 0 0 12px; padding-left: 1.3em; }
+    li { margin-bottom: 6px; }
+    .faq h3 {
+      font-size: 16px;
+      margin: 22px 0 4px;
+      color: var(--sea-deep);
+    }
+    .faq h3:first-of-type { margin-top: 4px; }
+    .faq p { margin: 0; }
+    a { color: var(--sea-deep); font-weight: 600; word-break: break-all; }
+    .btn {
+      display: block;
+      text-align: center;
+      background: var(--sea);
+      color: #fff;
+      text-decoration: none;
+      padding: 16px;
+      border-radius: 14px;
+      font-size: 17px;
+      margin-top: 10px;
+      font-weight: 600;
+    }
+    .btn.sub { background: var(--card); color: var(--sea-deep); border: 1.5px solid var(--card-border); }
+    footer { text-align: center; color: var(--ink-light); font-size: 13px; margin-top: 32px; }
+    footer p { margin: 4px 0; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="mark">●—●</div>
+      <h1>しまつなぎ</h1>
+      <p>おなじ数だけ 橋を架けて ぜんぶの島を つなぐ</p>
+    </header>
+
+    <p class="lang"><a href="index_en.html">English</a></p>
+
+    <section class="card">
+      <h2>このアプリについて</h2>
+      <p>
+        島に書かれた数字の数だけ橋を架けて、すべての島をひとつにつなぐパズルです。
+        やさしい 7×7 から、歯ごたえのある 13×13 まで、4つの段階・全132問を収録しています。
+      </p>
+      <p>
+        <strong>時間制限はありません。</strong>島も数字も大きく、ゆっくり考えられる作りにしています。
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>あそびかた</h2>
+      <ul>
+        <li>島に書かれた 数字は、その島から 出る 橋の 本数です。</li>
+        <li>橋は たてか よこに まっすぐ 架けます。ななめには 架かりません。</li>
+        <li>おなじ島どうしを 結ぶ 橋は 2本までです。</li>
+        <li>橋どうしは 交差できません。島を またぐことも できません。</li>
+        <li>すべての島が ひとつに つながれば かんせいです。</li>
+      </ul>
+      <p>
+        島から つなぎたい ほうへ 指で なぞると 橋が 架かります。
+        もう一度 なぞると 2本に、さらに もう一度で 消えます。橋を 押しても 同じように 変わります。
+      </p>
+      <p>
+        行きづまったら「もどす」「ぜんぶけす」「ヒント」が使えます。
+        くわしい遊びかたは、アプリのホーム画面の「遊び方」にも書いてあります。
+      </p>
+    </section>
+
+    <section class="card faq">
+      <h2>よくある質問</h2>
+
+      <h3>つぎの問題が開かないのですが？</h3>
+      <p>
+        <strong>1問 解くと、つぎの問題が開く</strong>しくみです。順番に解いていってください。
+        ホーム画面の「つぎの もんだい」を押すと、いま開いている問題がすぐに始まります。
+      </p>
+
+      <h3>クリアの記録は消えますか？</h3>
+      <p>
+        記録は<strong>お使いの端末の中だけ</strong>に保存しています。アプリを削除すると消えます。
+        サーバーにはお預かりしていないため、別の端末へ自動で引き継ぐことはできません。
+      </p>
+
+      <h3>インターネットにつながっていないと遊べませんか？</h3>
+      <p>
+        いいえ。<strong>通信は一切行いません。</strong>問題はアプリの中に入っているので、
+        電波のない場所でも遊べます。
+      </p>
+
+      <h3>広告や課金はありますか？</h3>
+      <p>
+        ありません。広告は表示せず、アプリ内課金もありません。
+      </p>
+
+      <h3>問題は増えますか？</h3>
+      <p>
+        アップデートで追加していきます。<strong>追加のときも、すでにある問題は入れ替えません。</strong>
+        これまでのクリア記録はそのまま残ります。
+      </p>
+
+      <h3>答えがいくつもある問題はありますか？</h3>
+      <p>
+        ありません。収録しているすべての問題は<strong>答えがひとつだけ</strong>になるよう、
+        配信前に機械的に検査しています。当てずっぽうで進む場面はありません。
+      </p>
+
+      <h3>色の見分けがつきにくいのですが？</h3>
+      <p>
+        <strong>色だけでお伝えしないようにしています。</strong>
+        数がちょうどになった島は草が生えて緑になり、多すぎる島はふちが点線になります。
+        色が分からなくても、草と点線の形で見分けられます。
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>お問い合わせ</h2>
+      <p>
+        ご不明な点・ご要望・不具合のご連絡は、App Store のアプリページ内
+        「デベロッパ」からお寄せください。いただいたお声は、より良いアプリづくりの参考にいたします。
+      </p>
+      <!-- ⚠️ App Store のページへのボタンは、公開されてから足すこと。
+           まだ出ていないURLを置くと壊れたリンクになる
+           （お絵かきロジックのマーケティングURLが404のまま2か月載っていた）
+      <a class="btn" href="https://apps.apple.com/app/idXXXXXXXXX">App Store のページを開く</a>
+      -->
+    </section>
+
+    <section class="card">
+      <h2>プライバシーポリシー</h2>
+      <p>個人情報のあつかいについては、こちらをご確認ください。</p>
+      <a class="btn sub" href="privacy_policy.html">プライバシーポリシーを見る</a>
+    </section>
+
+    <footer>
+      <p>提供元: kt-studio</p>
+    </footer>
+  </div>
+</body>
+</html>
