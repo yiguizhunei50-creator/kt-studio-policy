@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hashi Support | kt-studio</title>
+  <meta name="description" content="Support for Hashi - Island Puzzle: how to play, frequently asked questions, how to get in touch, and the privacy policy.">
+  <style>
+    :root {
+      /* アプリと同じ配色（lib/theme.dart の Paper） */
+      --sea: #3F6487;
+      --sea-deep: #2E4D6B;
+      --ink: #2A2419;
+      --ink-light: #7E7563;
+      --card: #FFFCF4;
+      --card-border: #E8DCC2;
+      --bg: #DEEBEC;
+      --grass: #5E8F4A;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.9;
+      -webkit-text-size-adjust: 100%;
+    }
+    .wrap {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 32px 20px 56px;
+    }
+    header {
+      text-align: center;
+      background: linear-gradient(160deg, var(--sea) 0%, var(--sea-deep) 100%);
+      color: #fff;
+      border-radius: 24px;
+      padding: 40px 24px;
+      box-shadow: 0 8px 24px rgba(46, 77, 107, .28);
+    }
+    header .mark { font-size: 44px; line-height: 1; letter-spacing: .06em; }
+    header h1 { margin: 14px 0 6px; font-size: 26px; letter-spacing: .02em; }
+    header p { margin: 0; font-size: 16px; opacity: .95; }
+    .lang { text-align: center; margin-top: 18px; font-size: 15px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--card-border);
+      border-radius: 20px;
+      padding: 24px 22px;
+      margin-top: 22px;
+      box-shadow: 0 4px 14px rgba(42, 36, 25, .06);
+    }
+    .card h2 { font-size: 19px; margin: 0 0 12px; color: var(--sea-deep); }
+    .card p { margin: 0 0 12px; }
+    .card p:last-child { margin-bottom: 0; }
+    ol, ul { margin: 0 0 12px; padding-left: 1.3em; }
+    li { margin-bottom: 6px; }
+    .faq h3 {
+      font-size: 16px;
+      margin: 22px 0 4px;
+      color: var(--sea-deep);
+    }
+    .faq h3:first-of-type { margin-top: 4px; }
+    .faq p { margin: 0; }
+    a { color: var(--sea-deep); font-weight: 600; word-break: break-all; }
+    .btn {
+      display: block;
+      text-align: center;
+      background: var(--sea);
+      color: #fff;
+      text-decoration: none;
+      padding: 16px;
+      border-radius: 14px;
+      font-size: 17px;
+      margin-top: 10px;
+      font-weight: 600;
+    }
+    .btn.sub { background: var(--card); color: var(--sea-deep); border: 1.5px solid var(--card-border); }
+    footer { text-align: center; color: var(--ink-light); font-size: 13px; margin-top: 32px; }
+    footer p { margin: 4px 0; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="mark">&#9679;&mdash;&#9679;</div>
+      <h1>Hashi</h1>
+      <p>Build as many bridges as the number, and connect every island</p>
+    </header>
+
+    <p class="lang"><a href="index.html">&#26085;&#26412;&#35486;</a></p>
+
+    <section class="card">
+      <h2>About this app</h2>
+      <p>
+        Build as many bridges as the number on each island, and connect every island
+        into one group. 132 puzzles across four levels, from a gentle 7&times;7 to a
+        demanding 13&times;13.
+      </p>
+      <p>
+        <strong>There is no time limit.</strong> Islands and numbers are drawn large,
+        so you can take as long as you like.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>How to play</h2>
+      <ul>
+        <li>The number on an island is exactly how many bridges leave it.</li>
+        <li>Bridges run straight, up-down or left-right. No diagonals.</li>
+        <li>At most two bridges between the same pair of islands.</li>
+        <li>Bridges cannot cross each other or pass over an island.</li>
+        <li>The puzzle is solved when every island is connected into one group.</li>
+      </ul>
+      <p>
+        Drag from an island toward the one you want to link. Drag again for a second
+        bridge, and once more to remove it. Tapping a bridge cycles it the same way.
+      </p>
+      <p>
+        Stuck? Use Undo, Clear, or Hint. The full rules are also in "How to play"
+        on the home screen.
+      </p>
+    </section>
+
+    <section class="card faq">
+      <h2>Frequently asked questions</h2>
+
+      <h3>The next puzzle will not open. Why?</h3>
+      <p>
+        <strong>Solving one puzzle opens the next one.</strong> Puzzles unlock in order.
+        Tap "Next puzzle" on the home screen to jump straight to the one that is open.
+      </p>
+
+      <h3>Will I lose my progress?</h3>
+      <p>
+        Your progress is kept <strong>on your device only</strong>, and it is removed when
+        you delete the app. Nothing is stored on a server, so it cannot be transferred
+        to another device automatically.
+      </p>
+
+      <h3>Do I need an internet connection?</h3>
+      <p>
+        No. <strong>The app never uses the internet.</strong> Every puzzle is bundled with
+        the app, so you can play anywhere.
+      </p>
+
+      <h3>Are there ads or in-app purchases?</h3>
+      <p>
+        No. The app shows no advertising and has no in-app purchases.
+      </p>
+
+      <h3>Will more puzzles be added?</h3>
+      <p>
+        Yes, in future updates. <strong>Existing puzzles are never replaced when new ones
+        are added</strong>, so the puzzles you have already solved stay solved.
+      </p>
+
+      <h3>Can a puzzle have more than one solution?</h3>
+      <p>
+        No. Every puzzle is checked by machine before release to make sure it has
+        <strong>exactly one solution</strong>. You never have to guess.
+      </p>
+
+      <h3>I have trouble telling the colours apart.</h3>
+      <p>
+        <strong>Colour is never the only signal.</strong> An island with the right count
+        grows grass and turns green; an island with too many bridges gets a dashed edge.
+        The grass and the dashed edge tell you the same thing as the colour.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Contact</h2>
+      <p>
+        For questions, requests, or problems, please use the "Developer" link on the
+        app's App Store page. Your feedback helps make the app better.
+      </p>
+      <!-- Add the App Store button only once the app is live.
+           A link to a page that does not exist yet is a broken link.
+      <a class="btn" href="https://apps.apple.com/app/idXXXXXXXXX">Open the App Store page</a>
+      -->
+    </section>
+
+    <section class="card">
+      <h2>Privacy policy</h2>
+      <p>How your information is handled:</p>
+      <a class="btn sub" href="privacy_policy_en.html">Read the privacy policy</a>
+    </section>
+
+    <footer>
+      <p>Published by kt-studio</p>
+    </footer>
+  </div>
+</body>
+</html>
